@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/hardinesszone?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [zip] (required) - The zip code to get the USDA Plant Hardiness Zone for [minLength: 5, maxLength: 5]
+/// * [zip] (required) - The US ZIP code to get the USDA Plant Hardiness Zone for. ZIP+4 (97201-1234) and ZIPs missing their leading zero (2134) are accepted [minLength: 3, maxLength: 10]
 class HardinesszoneClient {
   final String apiKey;
   final String baseUrl;
@@ -57,7 +57,7 @@ class HardinesszoneClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'zip': ValidationRule(type: 'string', required: true, minLength: 5, maxLength: 5),
+    'zip': ValidationRule(type: 'string', required: true, minLength: 3, maxLength: 10),
   };
 
   HardinesszoneClient(this.apiKey, {
