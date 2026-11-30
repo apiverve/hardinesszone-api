@@ -11,7 +11,7 @@ namespace APIVerve.API.USDAHardinessZone
     public class USDAHardinessZoneQueryOptions
     {
         /// <summary>
-        /// The zip code to get the USDA Plant Hardiness Zone for
+        /// The US ZIP code to get the USDA Plant Hardiness Zone for. ZIP+4 (97201-1234) and ZIPs missing their leading zero (2134) are accepted
         /// </summary>
         [JsonProperty("zip")]
         public string Zip { get; set; }
