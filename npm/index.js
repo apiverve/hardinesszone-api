@@ -30,7 +30,7 @@ class hardinesszoneWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/hardinesszone';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"zip":{"type":"string","required":true,"minLength":5,"maxLength":5}};
+        this.validationRules = {"zip":{"type":"string","required":true,"minLength":3,"maxLength":10}};
     }
 
     /**
