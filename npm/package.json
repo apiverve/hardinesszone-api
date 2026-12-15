@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/hardinesszone",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "USDA Hardiness Zone looks up the plant hardiness zone by ZIP code, mapping any US ZIP code to its temperature range. Paid plans add the zone classification code and zone title, Celsius values, and plant survival recommendations.",
   "main": "index.js",
   "types": "index.d.ts",
